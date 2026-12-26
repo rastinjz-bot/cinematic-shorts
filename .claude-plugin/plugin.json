@@ -1,0 +1,8 @@
+{
+  "name": "cinematic-shorts",
+  "description": "Edit your footage into smooth, cinematic vertical videos: matched cuts, one film look, sound that fits, and checks before you publish.",
+  "version": "1.0.0",
+  "author": { "name": "cinematic-shorts contributors" },
+  "license": "MIT",
+  "keywords": ["video", "editing", "shorts", "reels", "ffmpeg"]
+}

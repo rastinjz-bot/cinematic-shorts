@@ -1,0 +1,11 @@
+{
+  "name": "cinematic-shorts",
+  "owner": { "name": "cinematic-shorts contributors" },
+  "plugins": [
+    {
+      "name": "cinematic-shorts",
+      "source": "./",
+      "description": "Edit your footage into smooth, cinematic vertical videos: matched cuts, one film look, sound that fits, and checks before you publish."
+    }
+  ]
+}
