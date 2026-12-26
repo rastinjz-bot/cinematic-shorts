@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+demo-film/
+_film/
+*.mp4
+*.wav
+*.cuts.json
