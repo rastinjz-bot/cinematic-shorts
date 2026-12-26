@@ -24,9 +24,9 @@ Matched cuts, one film look, sound that fits the picture, soft titles. It runs o
 ```
 **Or by hand:** copy the folder `skills/cinematic-shorts` into `~/.claude/skills/`.
 
-Then install the Python parts:
+Then install the Python parts (`faster-whisper` is only for the speech checks):
 ```
-pip install -r skills/cinematic-shorts/requirements.txt
+pip install numpy scipy pillow faster-whisper
 ```
 
 ## Use it
@@ -36,7 +36,7 @@ Just ask Claude, for example:
 - "Check this video and tell me what to fix."
 
 ## Try it without any footage
-The demo draws its own pictures and makes its own sound:
+The demo draws its own pictures and makes its own sound. Ask Claude to "make the cinematic-shorts demo film", or download this project and run:
 ```
 cd skills/cinematic-shorts/scripts
 python demo.py demo-film
